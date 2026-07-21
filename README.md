@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/whoisyonaa?tab=repositories"><img width="220" src="assets/link-repositories.svg?v=links5" alt="Repositories" /></a>
-  <a href="https://t.me/itsyona"><img width="220" src="assets/link-telegram.svg?v=links5" alt="Telegram" /></a>
+  <a href="https://t.me/whoisyonaa"><img width="220" src="assets/link-telegram.svg?v=links5" alt="Telegram" /></a>
 </p>
 
 <img width="100%" src="assets/section-projects.svg?v=vector4" alt="Selected software" />
