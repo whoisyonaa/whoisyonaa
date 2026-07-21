@@ -1,16 +1,11 @@
-<svg width="580" height="270" viewBox="0 0 580 270" xmlns="http://www.w3.org/2000/svg">
-  <defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#39ff14" stroke-opacity=".07"/></pattern></defs>
-  <rect width="580" height="270" fill="#c0c0c0"/>
-  <path d="M2 268h576V2M2 268V2h576" fill="none" stroke="#fff" stroke-width="4"/><path d="M2 268h576V2" fill="none" stroke="#4b4b4b" stroke-width="5"/>
-  <rect x="13" y="13" width="554" height="39" fill="#000080"/>
-  <text x="30" y="40" fill="#fff" font-family="Courier New,monospace" font-size="21" font-weight="700">POCKETSKULL.APK</text>
-  <rect x="521" y="19" width="33" height="27" fill="#c0c0c0" stroke="#fff" stroke-width="2"/><path d="m529 25 17 15m0-15-17 15" stroke="#000" stroke-width="3"/>
-  <rect x="22" y="66" width="536" height="181" fill="#000" stroke="#555" stroke-width="3"/><rect x="22" y="66" width="536" height="181" fill="url(#g)"/>
-  <g font-family="Courier New,monospace">
-    <text x="42" y="103" fill="#39ff14" font-size="17">C:\APPS&gt; pocketskull --status</text>
-    <text x="42" y="151" fill="#fff" font-size="34" font-weight="700">POCKETSKULL</text>
-    <text x="42" y="185" fill="#b7ffab" font-size="17">HEALTH DATA, ASSEMBLED</text>
-    <text x="42" y="220" fill="#8c8c8c" font-size="15">ANDROID  |  HEALTH  |  OPEN SOURCE</text>
-    <rect x="292" y="132" width="12" height="20" fill="#39ff14"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<svg width="580" height="250" viewBox="0 0 580 250" xmlns="http://www.w3.org/2000/svg">
+  <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern></defs>
+  <rect width="580" height="250" fill="#000"/><rect x="2" y="2" width="576" height="246" fill="none" stroke="#fff" stroke-width="4"/><rect x="18" y="18" width="544" height="214" fill="url(#g)" stroke="#fff" stroke-opacity=".3"/>
+  <g font-family="OCR A Extended, OCR A Std, OCR-A, monospace" fill="#fff">
+    <text x="38" y="57" font-size="16" letter-spacing="1">$ RUN POCKETSKULL.APK</text><path d="M38 74h504" stroke="#fff" stroke-opacity=".5"/>
+    <text x="38" y="126" font-size="28" letter-spacing="2">POCKETSKULL</text>
+    <text x="38" y="163" font-size="15" letter-spacing="2">HEALTH DATA, ASSEMBLED</text>
+    <text x="38" y="204" font-size="13" opacity=".62">ANDROID / HEALTH / OPEN SOURCE</text>
+    <rect x="274" y="104" width="11" height="22"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
   </g>
 </svg>
