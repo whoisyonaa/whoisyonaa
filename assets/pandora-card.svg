@@ -1,9 +1,16 @@
-<svg width="560" height="280" viewBox="0 0 560 280" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6E4BFF"/><stop offset="1" stop-color="#211A45"/></linearGradient></defs>
-  <rect width="560" height="280" rx="28" fill="#0D0F13"/><circle cx="475" cy="32" r="180" fill="url(#p)" opacity=".55"/>
-  <rect x="42" y="42" width="68" height="68" rx="20" fill="#171A20" stroke="#8B73FF" stroke-width="2"/>
-  <path d="M61 73h30v24H61zM67 73v-8c0-13 18-13 18 0v8M76 82v7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="42" y="157" fill="#fff" font-family="Arial" font-size="38" font-weight="800">PANDORA</text>
-  <text x="42" y="194" fill="#AAB2BE" font-family="Arial" font-size="18">Пароли остаются вашими.</text>
-  <text x="42" y="238" fill="#B8AEFF" font-family="Arial" font-size="15" font-weight="700">WINDOWS · ANDROID · AES-256-GCM</text>
+<svg width="580" height="270" viewBox="0 0 580 270" xmlns="http://www.w3.org/2000/svg">
+  <defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#39ff14" stroke-opacity=".07"/></pattern></defs>
+  <rect width="580" height="270" fill="#c0c0c0"/>
+  <path d="M2 268h576V2M2 268V2h576" fill="none" stroke="#fff" stroke-width="4"/><path d="M2 268h576V2" fill="none" stroke="#4b4b4b" stroke-width="5"/>
+  <rect x="13" y="13" width="554" height="39" fill="#000080"/>
+  <text x="30" y="40" fill="#fff" font-family="Courier New,monospace" font-size="21" font-weight="700">PANDORA.EXE</text>
+  <rect x="521" y="19" width="33" height="27" fill="#c0c0c0" stroke="#fff" stroke-width="2"/><path d="m529 25 17 15m0-15-17 15" stroke="#000" stroke-width="3"/>
+  <rect x="22" y="66" width="536" height="181" fill="#000" stroke="#555" stroke-width="3"/><rect x="22" y="66" width="536" height="181" fill="url(#g)"/>
+  <g font-family="Courier New,monospace">
+    <text x="42" y="103" fill="#39ff14" font-size="17">C:\APPS&gt; pandora --status</text>
+    <text x="42" y="151" fill="#fff" font-size="40" font-weight="700">PANDORA</text>
+    <text x="42" y="185" fill="#b7ffab" font-size="17">LOCAL ENCRYPTED VAULT</text>
+    <text x="42" y="220" fill="#8c8c8c" font-size="15">WINDOWS  |  ANDROID  |  AES-256-GCM</text>
+    <rect x="279" y="132" width="12" height="20" fill="#39ff14"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+  </g>
 </svg>

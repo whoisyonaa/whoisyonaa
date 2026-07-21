@@ -1,52 +1,51 @@
 <div align="center">
-  <img width="100%" src="assets/profile-banner.svg" alt="Yona — open-source developer" />
+  <img width="100%" src="assets/profile-banner.svg" alt="YONA terminal" />
 </div>
 
-## Привет, я Yona
-
-Создаю приложения, которые решают повседневные задачи и оставляют контроль у пользователя. Мои главные направления — приватность, Android, desktop и продукты для здоровья.
+<br>
 
 <div align="center">
-  <a href="https://t.me/itsyona"><img src="https://img.shields.io/badge/Telegram-itsyona-111318?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://github.com/whoisyonaa?tab=repositories"><img src="https://img.shields.io/badge/Все_проекты-GitHub-111318?style=for-the-badge&logo=github&logoColor=white" alt="Все проекты" /></a>
+  <a href="https://github.com/whoisyonaa?tab=repositories"><img src="https://img.shields.io/badge/%3E_OPEN_REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=39ff14&labelColor=c0c0c0" alt="Repositories" /></a>
+  <a href="https://t.me/itsyona"><img src="https://img.shields.io/badge/%3E_OPEN_TELEGRAM-000000?style=for-the-badge&logo=telegram&logoColor=39ff14&labelColor=c0c0c0" alt="Telegram" /></a>
 </div>
 
-## Основные проекты
+<br>
+
+<div align="center">
+  <img src="assets/section-projects.svg" width="100%" alt="Selected software" />
+</div>
 
 <p align="center">
   <a href="https://github.com/whoisyonaa/pandora"><img width="49%" src="assets/pandora-card.svg" alt="Pandora" /></a>
   <a href="https://github.com/whoisyonaa/pocketskull"><img width="49%" src="assets/pocketskull-card.svg" alt="PocketSkull" /></a>
 </p>
 
-### Pandora
+| PROJECT | PLATFORM | BUILD | SOURCE |
+|:--|:--:|:--:|:--:|
+| **[PANDORA](https://github.com/whoisyonaa/pandora)** | Windows / Android | [Latest release](https://github.com/whoisyonaa/pandora/releases/latest) | Open |
+| **[POCKETSKULL](https://github.com/whoisyonaa/pocketskull)** | Android | [Download APK](https://github.com/whoisyonaa/pocketskull/releases/latest) | Open |
 
-Локальный менеджер паролей для Windows и Android. AES-256-GCM, мастер-пароль, PIN/биометрия и синхронизация только зашифрованного хранилища через WebDAV.
-
-### PocketSkull
-
-Открытое Android-приложение для питания, воды, веса, шагов, задач и базы знаний. Русский интерфейс, Health Connect и безопасная синхронизация с FatSecret.
-
-## Стек
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,electron,nodejs,kotlin,androidstudio,cloudflare,git,github&perline=10" alt="TypeScript, React, Vite, Electron, Node.js, Kotlin, Android Studio, Cloudflare, Git и GitHub" />
-</p>
-
-## Как я делаю продукты
-
-- **Сначала польза.** Интерфейс не должен мешать основной задаче.
-- **Приватность по умолчанию.** Секреты и личные данные не должны становиться платой за удобство.
-- **Готовый результат.** Подписанные APK, Windows-сборки, документация и воспроизводимые релизы.
-
-## Активность
+<br>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=whoisyonaa&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3DDC84&locale=ru" alt="Статистика GitHub" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whoisyonaa&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6&locale=ru" alt="Основные языки" />
+  <img src="assets/section-toolchain.svg" width="100%" alt="Toolchain" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=ts,react,vite,electron,nodejs,kotlin,androidstudio,cloudflare,git,github&theme=dark&perline=10" alt="Toolchain" />
 </div>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=whoisyonaa&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=3DDC84&area=true&hide_border=true&custom_title=Активность%20разработки" alt="График активности" />
+<br>
 
 <div align="center">
-  <sub>Open source · Privacy first · Build things people can actually use</sub>
+  <img src="assets/section-telemetry.svg" width="100%" alt="Repository telemetry" />
+  <br><br>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=whoisyonaa&show_icons=true&hide_border=false&border_color=808080&bg_color=000000&title_color=39ff14&text_color=c0c0c0&icon_color=39ff14&ring_color=39ff14&include_all_commits=true" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whoisyonaa&layout=compact&hide_border=false&border_color=808080&bg_color=000000&title_color=39ff14&text_color=c0c0c0&langs_count=8" alt="Languages" />
+</div>
+
+<br>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=whoisyonaa&bg_color=000000&color=c0c0c0&line=39ff14&point=ffffff&area=true&area_color=176b0b&hide_border=false&custom_title=COMMIT%20ACTIVITY" alt="Commit activity" />
+
+<div align="center">
+  <img width="100%" src="assets/footer-terminal.svg" alt="End of transmission" />
 </div>
