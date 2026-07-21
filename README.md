@@ -3,16 +3,15 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/whoisyonaa?tab=repositories">[ REPOSITORIES ]</a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://t.me/itsyona">[ TELEGRAM ]</a>
+  <a href="https://github.com/whoisyonaa?tab=repositories"><img width="220" src="assets/link-repositories.svg?v=links5" alt="Repositories" /></a>
+  <a href="https://t.me/itsyona"><img width="220" src="assets/link-telegram.svg?v=links5" alt="Telegram" /></a>
 </p>
 
 <img width="100%" src="assets/section-projects.svg?v=vector4" alt="Selected software" />
 
 <p align="center">
-  <a href="https://github.com/whoisyonaa/pandora"><img width="49%" src="assets/pandora-card.svg?v=vector4" alt="Pandora" /></a>
-  <a href="https://github.com/whoisyonaa/pocketskull"><img width="49%" src="assets/pocketskull-card.svg?v=vector4" alt="PocketSkull" /></a>
+  <a href="https://github.com/whoisyonaa/pandora"><img width="49%" src="assets/pandora-card.svg?v=logos5" alt="Pandora" /></a>
+  <a href="https://github.com/whoisyonaa/pocketskull"><img width="49%" src="assets/pocketskull-card.svg?v=logos5" alt="PocketSkull" /></a>
 </p>
 
 <img width="100%" src="assets/section-toolchain.svg?v=vector4" alt="Toolchain" />
