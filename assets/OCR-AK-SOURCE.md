@@ -1,9 +1,9 @@
-# Embedded OCR font
+# Vectorized OCR font
 
-The SVG assets embed **OCR-AK** by Retorillo.
+The SVG assets use vector outlines generated from **OCR-AK** by Retorillo.
 
 - Source: https://github.com/retorillo/ocr-ak
 - License: CC0 1.0 Universal
 - OCR-A source glyphs: public domain
 
-The embedded subset contains printable ASCII characters only.
+Text is converted into SVG paths so GitHub cannot substitute the typeface.
