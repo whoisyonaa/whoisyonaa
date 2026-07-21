@@ -1,0 +1,9 @@
+<svg width="560" height="280" viewBox="0 0 560 280" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#32ADE6"/><stop offset="1" stop-color="#123847"/></linearGradient></defs>
+  <rect width="560" height="280" rx="28" fill="#0D0F13"/><circle cx="475" cy="32" r="180" fill="url(#s)" opacity=".5"/>
+  <rect x="42" y="42" width="68" height="68" rx="20" fill="#171A20" stroke="#64D2FF" stroke-width="2"/>
+  <path d="M62 61c19-13 37 7 28 24-4 8-10 10-10 10H68s-13-7-11-20c1-6 3-10 5-14Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="68" cy="78" r="4" fill="#fff"/><circle cx="81" cy="78" r="4" fill="#fff"/><path d="M71 91v8m7-8v8" stroke="#fff" stroke-width="3"/>
+  <text x="42" y="157" fill="#fff" font-family="Arial" font-size="35" font-weight="800">POCKETSKULL</text>
+  <text x="42" y="194" fill="#AAB2BE" font-family="Arial" font-size="18">Здоровье. Ясно и по делу.</text>
+  <text x="42" y="238" fill="#64D2FF" font-family="Arial" font-size="15" font-weight="700">ANDROID · HEALTH · 100 СТАТЕЙ</text>
+</svg>

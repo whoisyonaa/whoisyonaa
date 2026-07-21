@@ -1,0 +1,9 @@
+<svg width="560" height="280" viewBox="0 0 560 280" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6E4BFF"/><stop offset="1" stop-color="#211A45"/></linearGradient></defs>
+  <rect width="560" height="280" rx="28" fill="#0D0F13"/><circle cx="475" cy="32" r="180" fill="url(#p)" opacity=".55"/>
+  <rect x="42" y="42" width="68" height="68" rx="20" fill="#171A20" stroke="#8B73FF" stroke-width="2"/>
+  <path d="M61 73h30v24H61zM67 73v-8c0-13 18-13 18 0v8M76 82v7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="157" fill="#fff" font-family="Arial" font-size="38" font-weight="800">PANDORA</text>
+  <text x="42" y="194" fill="#AAB2BE" font-family="Arial" font-size="18">Пароли остаются вашими.</text>
+  <text x="42" y="238" fill="#B8AEFF" font-family="Arial" font-size="15" font-weight="700">WINDOWS · ANDROID · AES-256-GCM</text>
+</svg>
