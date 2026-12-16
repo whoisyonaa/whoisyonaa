@@ -4,7 +4,7 @@
 
 Hi, I'm **Yona**. I'm <!-- age:start -->19<!-- age:end -->, and this is my GitHub page.
 
-I'm a writer with a lot of interests. I build tools for myself and share them here. Sometimes I need a way to catch repeated words in a draft. Sometimes I just want my Telegram stickers on WhatsApp.
+I’m a writer and a well-rounded person, so here you’ll find projects ranging from Obsidian plugins to programs that perform functions I was missing, as well as skills for AI agents.
 
 I use AI.
 
