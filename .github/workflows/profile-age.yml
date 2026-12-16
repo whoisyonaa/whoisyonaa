@@ -1,0 +1,84 @@
+name: Update profile age
+
+on:
+  schedule:
+    - cron: '17 19 * * *' # 00:17 UTC+05:00
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-age
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'whoisyonaa/whoisyonaa' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Change the marked age only when needed
+        shell: python
+        env:
+          YONA_BIRTH_DATE: ${{ secrets.YONA_BIRTH_DATE }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          import base64
+          import datetime as dt
+          import http.client
+          import json
+          import os
+          import re
+
+          birth = os.environ.pop("YONA_BIRTH_DATE", "")
+          if not birth:
+              print("::notice::YONA_BIRTH_DATE is not configured. README unchanged.")
+              raise SystemExit(0)
+          try:
+              born = dt.date.fromisoformat(birth)
+              if born.isoformat() != birth:
+                  raise ValueError
+          except ValueError:
+              raise SystemExit("Invalid secret format. Expected YYYY-MM-DD.") from None
+          del birth
+          today = dt.datetime.now(dt.timezone(dt.timedelta(hours=5))).date()
+          age = today.year - born.year - ((today.month, today.day) < (born.month, born.day))
+          if not 0 <= age <= 130:
+              raise SystemExit("Invalid age. README unchanged.")
+
+          headers = {
+              "Authorization": "Bearer " + os.environ.pop("GH_TOKEN"),
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "whoisyonaa-profile-age",
+              "Content-Type": "application/json",
+          }
+          path = "/repos/whoisyonaa/whoisyonaa/contents/README.md"
+
+          def api(method, body=None):
+              conn = http.client.HTTPSConnection("api.github.com", timeout=20)
+              try:
+                  conn.request(method, path, body=json.dumps(body) if body else None, headers=headers)
+                  response = conn.getresponse()
+                  if response.status != 200:
+                      raise SystemExit(f"GitHub API {method} failed (HTTP {response.status}).")
+                  return json.load(response)
+              finally:
+                  conn.close()
+
+          item = api("GET")
+          readme = base64.b64decode(item["content"])
+          marker = rb"(?<=<!-- age:start -->)[0-9]{1,3}(?=<!-- age:end -->)"
+          new, count = re.subn(marker, str(age).encode("ascii"), readme)
+          if count != 1 or readme.count(b"<!-- age:start -->") != 1 or readme.count(b"<!-- age:end -->") != 1:
+              raise SystemExit("Expected exactly one marked age. README unchanged.")
+          if new == readme:
+              print("Profile age is current.")
+          else:
+              api("PUT", {
+                  "message": "Refresh profile age",
+                  "content": base64.b64encode(new).decode("ascii"),
+                  "sha": item["sha"],
+              })
+              print("Updated the profile age.")
