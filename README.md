@@ -7,6 +7,7 @@ Hi, I'm **Yona**. I'm <!-- age:start -->19<!-- age:end -->, and this is my GitHu
 I’m a writer and a well-rounded person, so here you’ll find projects ranging from Obsidian plugins to programs that perform functions I was missing, as well as skills for AI agents.
 
 I use AI.
+Gemini №1 Fan. 
 
 <h2><img src="assets/engraving/directory-mark.svg" width="30" height="30" alt=""> Project directory</h2>
 
