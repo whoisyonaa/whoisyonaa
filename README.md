@@ -25,7 +25,7 @@ Gemini №1 Fan.
 
 <h2><img src="assets/engraving/contact-mark.svg" width="30" height="30" alt=""> Contact &amp; tools</h2>
 
-**Telegram:** [@whoisyona](https://t.me/whoisyona)  
+**Telegram:** [@youknowyona](https://t.me/youknowyona)  
 **Discord:** `@whoisyona`  
 **Languages:** Russian, English  
 **Software:** Photoshop, Illustrator, Obsidian
